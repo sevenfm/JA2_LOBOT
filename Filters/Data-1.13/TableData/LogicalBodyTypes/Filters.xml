@@ -394,7 +394,7 @@
 	</Filter>
 	<Filter name="Longsleeves">
 		<OR>
-			<VESTPOS op="in">188, 189, 190, 191, 806, 818, 830</VESTPOS>
+			<VESTPOS op="in">188, 189, 190, 191, 806</VESTPOS>
 			<UNDERARMOR_SHIRT>1</UNDERARMOR_SHIRT>
 		</OR>
 	</Filter>
@@ -628,7 +628,7 @@
 	</Filter>
 	<Filter name="SWATLeggings">
 		<AND>
-			<LEGPOS op="in">294, 820, 832</LEGPOS>
+			<LEGPOS op="in">294</LEGPOS>
 		</AND>
 	</Filter>
 	<Filter name="SWATLeggingsAndPistolLeft">
@@ -806,7 +806,7 @@
 	</Filter>
 	<Filter name="SWATHelmet">
 		<AND>
-			<HELMETPOS op="in">293, 819, 831</HELMETPOS>
+			<HELMETPOS op="in">293</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="SWATHelmetAndPistolLeft">
@@ -3597,7 +3597,7 @@
 	</Filter>
 	<Filter name="SWATVest">
 		<AND>
-			<VESTPOS op="in">295, 821, 833</VESTPOS>
+			<VESTPOS op="in">295</VESTPOS>
 		</AND>
 	</Filter>
 	<Filter name="SWATVestAndPistolLeft">
@@ -3713,17 +3713,17 @@
 	</Filter>
 	<Filter name="EODvest">
 		<AND>
-			<VESTPOS op="in">806, 818, 830</VESTPOS>
+			<VESTPOS op="in">806</VESTPOS>
 		</AND>
 	</Filter>
 	<Filter name="EODpants">
 		<AND>
-			<LEGPOS op="in">805, 817, 829</LEGPOS>
+			<LEGPOS op="in">805</LEGPOS>
 		</AND>
 	</Filter>
 	<Filter name="EODhelmet">
 		<AND>
-			<HELMETPOS op="in">804, 816, 828</HELMETPOS>
+			<HELMETPOS op="in">804</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="EODvestAndPistolLeft">

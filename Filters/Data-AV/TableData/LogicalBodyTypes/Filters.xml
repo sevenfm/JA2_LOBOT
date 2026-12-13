@@ -394,7 +394,7 @@
 	</Filter>
 	<Filter name="Longsleeves">
 		<OR>
-			<VESTPOS op="in">188, 189, 190, 191, 806, 818, 830, 840, 849, 1101, 1136, 2121, 2178, 2179, 2190, 2279, 2353, 2535, 2727</VESTPOS>
+			<VESTPOS op="in">188, 189, 190, 191, 806, 840, 849, 1101, 1136, 2121, 2178, 2179, 2190, 2279, 2353, 2535, 2727</VESTPOS>
 			<UNDERARMOR_SHIRT>1</UNDERARMOR_SHIRT>
 		</OR>
 	</Filter>
@@ -3713,17 +3713,17 @@
 	</Filter>
 	<Filter name="EODvest">
 		<AND>
-			<VESTPOS op="in">806, 818, 830</VESTPOS>
+			<VESTPOS op="in">806</VESTPOS>
 		</AND>
 	</Filter>
 	<Filter name="EODpants">
 		<AND>
-			<LEGPOS op="in">805, 817, 829</LEGPOS>
+			<LEGPOS op="in">805</LEGPOS>
 		</AND>
 	</Filter>
 	<Filter name="EODhelmet">
 		<AND>
-			<HELMETPOS op="in">804, 816, 828</HELMETPOS>
+			<HELMETPOS op="in">804</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="EODvestAndPistolLeft">

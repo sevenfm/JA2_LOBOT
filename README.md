@@ -13,13 +13,13 @@ All 7 `Filters.xml` files have been simulated against the JA2 1.13+AI C++ LOBOT 
 
 | Mod | Patch File | Engine Errors | Weapons (Specific / Generic) | Armour Mapped | LBE Mapped |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Data-1.13** | [Filters.xml](Filters/Data-1.13/TableData/LogicalBodyTypes/Filters.xml) | **0** | 350 specific / 1 generic | 79 | 78 |
+| **Data-1.13** | [Filters.xml](Filters/Data-1.13/TableData/LogicalBodyTypes/Filters.xml) | **0** | 350 specific / 0 generic | 67 | 78 |
 | **Data-SDO** | [Filters.xml](Filters/Data-SDO/TableData/LogicalBodyTypes/Filters.xml) | **0** | 638 specific / 0 generic | 87 | 59 |
 | **Data-AFS** | [Filters.xml](Filters/Data-AFS/TableData/LogicalBodyTypes/Filters.xml) | **0** | 1172 specific / 77 generic | 92 | 109 |
 | **Data-AIM** | [Filters.xml](Filters/Data-AIM/TableData/LogicalBodyTypes/Filters.xml) | **0** | 911 specific / 8 generic | 313 | 144 |
-| **Data-AV** | [Filters.xml](Filters/Data-AV/TableData/LogicalBodyTypes/Filters.xml) | **0** | 823 specific / 11 generic | 222 | 120 |
+| **Data-AV** | [Filters.xml](Filters/Data-AV/TableData/LogicalBodyTypes/Filters.xml) | **0** | 823 specific / 10 generic | 216 | 120 |
 | **Data-BRAINMOD** | [Filters.xml](Filters/Data-BRAINMOD/TableData/LogicalBodyTypes/Filters.xml) | **0** | 1346 specific / 13 generic | 371 | 166 |
-| **Data-IoV_Revised** | [Filters.xml](Filters/Data-IoV_Revised/TableData/LogicalBodyTypes/Filters.xml) | **0** | 1125 specific / 8 generic | 178 | 116 |
+| **Data-IoV_Revised** | [Filters.xml](Filters/Data-IoV_Revised/TableData/LogicalBodyTypes/Filters.xml) | **0** | 1125 specific / 7 generic | 178 | 116 |
 
 ## Installation
 1. Download the desired `Filters.xml` (or clone/download the `Filters/` folder).
