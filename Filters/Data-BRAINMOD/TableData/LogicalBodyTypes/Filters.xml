@@ -11,14 +11,16 @@
 			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 		</AND>
 		<OR>
-			<WEAPON_TYPE>GUN_PISTOL</WEAPON_TYPE>
-			<HANDPOS op="in">4455, 4457, 4468, 4482, 4486, 4537, 4542, 4707, 4843, 5661, 5662, 5689, 5696, 5757, 5758, 5777</HANDPOS>
+			<WEAPON_CLASS>HANDGUNCLASS</WEAPON_CLASS>
+			<WEAPON_CLASS>SMGCLASS</WEAPON_CLASS>
+			<WEAPON_CLASS>RIFLECLASS</WEAPON_CLASS>
+			<WEAPON_CLASS>MGCLASS</WEAPON_CLASS>
+			<WEAPON_CLASS>SHOTGUNCLASS</WEAPON_CLASS>
 		</OR>
 	</Filter>
 	<Filter name="HasOnlyPistolInHand">
 		<AND>
-			<WEAPON_TYPE>GUN_PISTOL</WEAPON_TYPE>
-			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
+			<FILTER>HasPistolInHand</FILTER>
 			<SECONDHANDPOS op="in">0</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -28,24 +30,16 @@
 			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 		</AND>
 	</Filter>
-	<Filter name="HasPistolOrMPistolInRightHand">
-		<OR>
-			<FILTER>HasPistolInHand</FILTER>
-			<FILTER>HasMPistolInHand</FILTER>
-		</OR>
-		<AND>
-			<LEFT_WEAPON_TYPE not="">GUN_PISTOL</LEFT_WEAPON_TYPE>
-			<LEFT_WEAPON_TYPE not="">GUN_M_PISTOL</LEFT_WEAPON_TYPE>
-			<SECONDHANDPOS not="" op="in">4455, 4457, 4468, 4482, 4486, 4537, 4542, 4707, 4843, 5661, 5662, 5689, 5696, 5757, 5758, 5777</SECONDHANDPOS>
-		</AND>
-	</Filter>
 	<Filter name="HasPistolInLeftHand">
 		<AND>
 			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 		</AND>
 		<OR>
-			<LEFT_WEAPON_TYPE>GUN_PISTOL</LEFT_WEAPON_TYPE>
-			<SECONDHANDPOS op="in">4455, 4457, 4468, 4482, 4486, 4537, 4542, 4707, 4843, 5661, 5662, 5689, 5696, 5757, 5758, 5777</SECONDHANDPOS>
+			<LEFT_WEAPON_CLASS>HANDGUNCLASS</LEFT_WEAPON_CLASS>
+			<LEFT_WEAPON_CLASS>SMGCLASS</LEFT_WEAPON_CLASS>
+			<LEFT_WEAPON_CLASS>RIFLECLASS</LEFT_WEAPON_CLASS>
+			<LEFT_WEAPON_CLASS>MGCLASS</LEFT_WEAPON_CLASS>
+			<LEFT_WEAPON_CLASS>SHOTGUNCLASS</LEFT_WEAPON_CLASS>
 		</OR>
 	</Filter>
 	<Filter name="HasMPistolInLeftHand">
@@ -57,25 +51,31 @@
 	<Filter name="HasPistolOrMPistolInLeftHand">
 		<OR>
 			<FILTER>HasPistolInLeftHand</FILTER>
-			<FILTER>HasMPistolInLeftHand</FILTER>	
+			<FILTER>HasMPistolInLeftHand</FILTER>
 		</OR>
+	</Filter>
+	<Filter name="HasPistolOrMPistolInRightHand">
+		<AND>
+			<FILTER>HasPistolInHand</FILTER>
+			<FILTER not="">HasPistolOrMPistolInLeftHand</FILTER>
+		</AND>
 	</Filter>
 	<Filter name="HasDualRightPistol">
 		<AND>
 			<FILTER>HasPistolInHand</FILTER>
-			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>	
+			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>
 		</AND>
 	</Filter>
 	<Filter name="HasDualRightMPistol">
 		<AND>
 			<FILTER>HasMPistolInHand</FILTER>
-			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>	
+			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>
 		</AND>
 	</Filter>
 	<Filter name="DualHandguns">
 		<AND>
-			<FILTER>HasPistolOrMPistolInRightHand</FILTER>
-			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>	
+			<FILTER>HasPistolInHand</FILTER>
+			<FILTER>HasPistolOrMPistolInLeftHand</FILTER>
 		</AND>
 	</Filter>
 	<Filter name="HasRifleTypeWeaponInHand">
@@ -1030,675 +1030,812 @@
 	</Filter>
 	<Filter name="HasOverunderInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4866, 5607, 5608, 5667, 5668, 5695</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasIthacaInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5609, 5615, 5618, 5671, 5702</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMP133InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">31, 5606, 5619, 5666, 5672, 5674</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasFP6InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5605, 5616, 5620, 5628, 5669, 5673, 5682, 5720</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSDASSInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5617, 5622, 5625, 5626, 5670, 5675, 5678, 5679</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasNeosteadInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5639, 5640, 5641, 5642, 5685, 5686, 5687, 5688</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasConvertibleInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5611, 5612</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSuper90InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5610, 5613, 5614</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasStreetSweeperInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4066, 5637, 5638, 5683, 5684</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSPAS15InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">32, 5636, 5650</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasUSAS12DrumInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5601, 5602</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasCAWSInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">33, 5717, 5718</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPancorInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5603</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMasterkeyInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5624, 5677, 5690</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHandMortarInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">-1</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSaiga12kInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5643, 5644, 5645, 5646, 5647, 5648, 5649, 5691, 5692, 5693, 5694, 5706, 5707, 5708, 5709</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSPAS12InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5631, 5632, 5633, 5634</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasShotgunInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<WEAPON_TYPE>GUN_SHOTGUN</WEAPON_TYPE>
 		</AND>
 	</Filter>
 	<Filter name="HasAKMInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">26, 4773, 4797, 5361, 5391, 5402, 5405</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAKMSInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5356, 5357, 5359, 5360, 5392, 5393, 5395, 5396, 5403, 5404</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAKMSUInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5351, 5352, 5353, 5354, 5398, 5399, 5400, 5401, 5406, 5407, 5408, 5409, 5491, 5492</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAK74InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">25, 4736, 4737, 4738, 4754, 4755, 4784, 4785, 4807, 4808, 4838, 4839, 5110, 5111, 5112, 5113, 5114, 5211, 5212, 5213, 5214, 5264, 5265, 5266, 5472</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAKS74InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5108, 5109, 5267, 5268, 5473, 5474</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAKS74UInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">14, 5101, 5103, 5104, 5105, 5106, 5131, 5132, 5425, 5426</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAK107InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5119, 5120, 5121, 5122, 5219, 5220, 5221, 5222</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAK104InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5366, 5367, 5368, 5369, 5370, 5427, 5428, 5429, 5430</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAK103InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4799, 4800, 5362, 5363, 5364, 5365, 5371</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAK102InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5115, 5116, 5117, 5118, 5215, 5216, 5217, 5218, 5262, 5263, 5269, 5270</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAN94InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5127, 5128</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAEK971InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5125, 5126</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAEK973InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5376, 5377, 5378, 5379</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAMD65InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5374, 5375</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasGrozaInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5418, 5431, 5496</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasVZ58InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5372, 5373</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasRK62InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5245, 5246, 5247, 5382, 5383</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasValmetM82InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5278</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasASVALInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5390, 5419, 5421, 5422</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasVikhrInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5423, 5424, 5432, 5433</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasINSASInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5244</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasGalilARInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5229, 5230, 5231, 5238, 5239, 5240, 5306, 5307, 5308</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasGalilSARInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5226, 5227, 5228, 5235, 5236, 5237</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasGalilMARInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4563, 4564, 5223, 5224, 5225, 5232, 5233, 5234, 5498, 5499</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasFALCarbineInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5303, 5304, 5312, 5345</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasFALOSWInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5313, 5314</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasFNCInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5186, 5187, 5250, 5251, 5252, 5253</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasF2000InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4759, 4934, 5300</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasG3InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">29, 5338, 5593</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasG3KA4InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5165, 5166, 5167, 5168, 5169, 5170, 5173, 5174, 5175, 5176, 5331, 5332, 5333, 5334, 5335, 5336</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMC51InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5319, 5320, 5321, 5322, 5323, 5324, 5325, 5326, 5327, 5328, 5329, 5330</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasCETMEInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5310, 5493, 5584, 5594</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasG41InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">21, 5171, 5172</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHK53InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">13, 5160, 5161, 5162, 5163, 5164</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasG36InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5195, 5196</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasG36RASInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5197, 5198</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasG36KInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5191, 5192</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasG36KRASInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5193, 5194</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasG36CInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5189, 5190</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM16A4InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4662, 5146, 5147, 5148, 5149, 5150, 5152, 5153, 5301, 5465, 5604</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasC7InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">23</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM4A1InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5129, 5130, 5143, 5144, 5151, 5156, 5272, 5446, 5447</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasColtCommandoInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">12, 4693, 5142, 5145, 5154, 5183, 5184, 5185, 5248, 5249</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAR5716InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5437</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHK41610InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4692, 5199, 5271, 5274, 5340, 5381, 5389, 5486</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHK41616InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5066, 5188, 5200, 5201, 5273, 5485, 5528</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHK41620InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4891, 5202, 5341</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHK417InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4864, 5339, 5342, 5497</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM468InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5444, 5445, 5448</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasXCRInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5449, 5450, 5483, 5484</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSR47InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5380, 5388</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAR7090InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5155</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSCARLCQCInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5177, 5178, 5254, 5255, 5458, 5459, 5475, 5476</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSCARHCQCInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5315, 5316</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSCAR68CQCInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5438, 5439, 5454, 5455</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSCARWPCQCInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5384, 5385, 5410, 5411</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSCARLSVInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5181, 5182, 5256, 5257, 5462, 5463, 5479, 5480</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSCARHSVInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5317, 5318</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSCAR68SVInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5442, 5443, 5456, 5457</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSCARWPSVInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5386, 5387, 5414, 5415, 5494, 5495</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasXM8InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5260</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasXM8CompactInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5258, 5259</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasXM8SharpshooterInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5261</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasXM8AutomaticInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5540</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSG550InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5207, 5208</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSG551InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5205, 5206</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSG552InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5203, 5204</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSG540InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4561, 4562, 5209, 5210</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSG542InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5309</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAUGInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">20, 5281, 5282, 5283, 5285, 5286, 5287, 5288, 5289</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAUGA3InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4774, 5290, 5451</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasL85InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5279, 5280, 5535</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasTavorInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5276, 5277, 5298, 5299, 5346, 5347, 5416, 5417, 5452, 5453, 5487, 5488, 5500</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSAR21InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5297</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasQBZ97InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4596, 4597, 5136, 5296, 5470, 5471, 5546</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM14EBRInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4777, 4779, 4827, 4877, 5344, 5562</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSteyrACRInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5464, 5466</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasG11InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">30, 5468, 5469, 5564</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAICWInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5291</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasXM29InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4593, 5292, 5293</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasFALInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">28, 4772, 5305</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasFAMASInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">24, 5295</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSCARInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5179, 5180, 5412, 5413, 5440, 5441, 5460, 5461, 5477, 5478</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAKInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5123, 5124, 5355, 5394, 5397, 5489, 5490</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasARInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<WEAPON_CLASS>RIFLECLASS</WEAPON_CLASS>
 		</AND>
 	</Filter>
 	<Filter name="HasMP5A4InHand">
 		<AND>
-			<HANDPOS op="in">4436, 4437, 4438, 4439, 4440, 4441, 4448, 4449, 4450, 4451, 4452, 4453, 4454, 4456</HANDPOS>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
+			<HANDPOS op="in">4436, 4437, 4438, 4439, 4440, 4441, 4448, 4449, 4450, 4451, 4452, 4453, 4454, 4455, 4456, 4457</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMP5SD5InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4442, 4443, 4444, 4445, 4446, 4447</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMP540InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4504, 4505, 4506, 4507, 4508, 4509</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMP510InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4523, 4524, 4525, 4526, 4527, 4528</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasUMPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4363, 4428, 4429, 4432, 4433, 4521, 4522, 4574, 4575, 4582, 4583, 4648</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSAFInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4410, 4411, 4501, 4502, 4510, 4511</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSAFSDInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4412, 4413, 4473, 4474, 4475</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasColtSMGInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4406, 4407, 4530, 4576, 4577</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAUGParaInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4458, 4459</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasBizonInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4426, 4427, 4430, 4431, 4483, 4484, 4546, 4547, 4608, 4609, 4628, 4629</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasOTS39InHand">
 		<AND>
-			<HANDPOS op="in">4345, 4355, 4461, 4481, 4610, 4611, 4630, 4631</HANDPOS>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
+			<HANDPOS op="in">4345, 4355, 4461, 4481, 4482, 4610, 4611, 4630, 4631</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasCalicoSMGInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4401, 4402, 4491, 4492</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSpectreInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4321, 4485</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasType85InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">16, 4602, 4603, 4621, 4622, 4623</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM12InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4320</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasUziInHand">
 		<AND>
-			<HANDPOS op="in">10, 4302, 4307, 4309, 4315, 4317, 4322, 4324, 4325, 4326, 4328, 4329, 4341, 4343, 4349, 4351, 4353, 4367, 4368, 4373, 4375, 4376, 4381, 4386, 4391, 4403, 4404, 4405, 4414, 4467, 4536, 4541, 4548, 4549, 4578, 4646, 4647, 4656, 4657, 5743</HANDPOS>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
+			<HANDPOS op="in">10, 4302, 4307, 4309, 4315, 4317, 4322, 4324, 4325, 4326, 4328, 4329, 4341, 4343, 4349, 4351, 4353, 4367, 4368, 4373, 4375, 4376, 4381, 4386, 4391, 4403, 4404, 4405, 4414, 4467, 4468, 4536, 4537, 4541, 4542, 4548, 4549, 4578, 4646, 4647, 4656, 4657, 5743</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMPLInHand">
 		<AND>
-			<HANDPOS op="in">4418, 4419, 4420, 4421, 4434, 4435</HANDPOS>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
+			<HANDPOS op="in">4418, 4419, 4420, 4421, 4434, 4435, 4486</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSA24InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4605, 4625</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasCarlGustafInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4408, 4409, 4469, 4470, 4579, 4580, 4606, 4607, 4626, 4627</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMAT49InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4422, 4423</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSterlingInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4416, 4417, 4460</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasOwenInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4472, 4553, 4573</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMP4144InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4424, 4425, 4650</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM1928InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4493, 4572</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAR5711InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5435, 5436</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasKACPDWInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4400, 4463, 4464, 4465, 4466, 4512, 4513, 4514, 4515, 4557, 4558, 4559, 4560, 4641, 4642, 4643, 4644, 5481, 5482</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPDRInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4645</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMetalStormInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5744</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasP90InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">15, 4592</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasTommyGunInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">11, 4566, 4567, 4581, 4584</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPPSH41InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4415, 4462, 4551, 4604, 4624</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSMGInHand">
+		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
+		</AND>
 		<OR>
 			<WEAPON_TYPE>GUN_SMG</WEAPON_TYPE>
 			<WEAPON_TYPE>GUN_M_PISTOL</WEAPON_TYPE>
@@ -1706,66 +1843,79 @@
 	</Filter>
 	<Filter name="HasSL8InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4712, 4752</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSL8RASInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4753</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMini14InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">22, 4659, 4719, 4741, 4743, 4744, 4745, 4746, 4747, 4748, 4749, 4751, 4794, 4795, 4876</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSKSInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">17, 4764, 4782, 4792, 4793, 4796, 4798, 4802, 4803, 4814, 4872</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM1CarbineInHand">
 		<AND>
-			<HANDPOS op="in">4565, 4723, 4724, 4734, 4821, 4822, 4823, 4824, 4825, 4826, 4841, 4842, 4896, 4897, 5746</HANDPOS>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
+			<HANDPOS op="in">4565, 4707, 4723, 4724, 4734, 4821, 4822, 4823, 4824, 4825, 4826, 4841, 4842, 4843, 4896, 4897, 5746</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHEZIInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4820, 4861</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasCalicoRifleInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">68, 4702, 4844, 4845</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasCX4StormInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4503, 4654, 4655, 4658, 4696, 4705, 4706, 4848, 4849</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPS90InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4730, 4731</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasWinchester94InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4671, 4681, 4686, 4687, 4704, 4713, 4716, 4717, 4718, 4721, 4722, 4725, 4726, 4806, 4828, 5627, 5701, 5703</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasGarandInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">27, 4682, 4683, 4766, 4771, 4783, 4801, 4804, 4811, 4813, 4831, 4832, 4833, 4834, 4836, 4837, 4840, 4867, 4871, 4873, 4898, 4899, 4900, 5302, 5561</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasBeowulfInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4691, 4851, 4852, 4853, 4854, 4855, 4856</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasRifleInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<WEAPON_TYPE>GUN_RIFLE</WEAPON_TYPE>
 		</AND>
 	</Filter>
@@ -1775,336 +1925,403 @@
 			<WEAPON_TYPE>GUN_AS_RIFLE</WEAPON_TYPE>
 		</OR>
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">-1</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMG36InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5522, 5523</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMG36RASInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5524, 5525</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAUGHBARInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5536, 5537</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasShrikeInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4471, 5511</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMinimiSPWInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">34, 5504, 5517, 5518, 5531, 5532, 5533, 5534, 5563, 5566, 5567</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMG43InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5526, 5527, 5553, 5554</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAmeliInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5512</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasUltimaxInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5538</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasRPDInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5506, 5507, 5578</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasRPK74InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">35, 5502, 5503, 5539</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPechenegInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5576</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHK21InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">36, 5521</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasFNMAGInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5551, 5556, 5565</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM60InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5555, 5750</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMG3InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5557, 5591, 5592, 5600</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM1919InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5570, 5582, 5583, 5587</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasRPKInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5505, 5508, 5558, 5560, 5571, 5573, 5581, 5595, 5596, 5598, 5599</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPKMInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5559, 5577, 5586</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMGInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<WEAPON_TYPE>GUN_LMG</WEAPON_TYPE>
 		</AND>
 	</Filter>
 	<Filter name="HasGalilSniperInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4925</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM21InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4917</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM21EBRInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4918, 4936</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasC7CTInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4901</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMSG90InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4904, 4916</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSR25InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4913, 4935, 5061, 5096</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM76InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4928, 4929, 4930, 4951</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSVUInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4906, 5006, 5007, 5009</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasWA2000InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4926, 5044</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasFRF2InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4915, 5100</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSteyrScoutInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4819, 4922</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSSGP1InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4750, 4923, 5742</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM501InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4912</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasR93InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4927, 5042, 5072, 5093</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM24InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">19, 4903, 4952, 5071, 5097</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM40A1InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4919</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasTRG22InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4921, 5027</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasCZ700InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4914</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasParkerHaleInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4905, 4920, 5073</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasR1InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4757, 4775, 4835, 4862, 4863, 5041</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSOShortyInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5043</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSV98InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5008</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAWMInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4932, 4933, 5021, 5022</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSR100InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5026</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM98InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4962, 4963, 4964, 5023, 5024, 5028, 5045, 5076, 5077, 5081, 5082, 5083, 5084</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDSR1InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4924, 5025</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM82A2InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4961</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasKSVKInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4965, 4966, 4971, 4972</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasOSVInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4973, 4974, 4986, 4987</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSL9SDInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5031, 5032, 5033</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasVSSVintorezInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4703, 4711, 4991, 4992</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasVSK94InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4993</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasVSSKInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4981, 4982, 4983</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDragunovInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">18, 4780, 4805, 4881, 5004, 5005, 5010</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSVDSInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4902, 5002, 5003, 5091, 5092</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPSG1InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4911</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPatriotInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4651, 4652, 4661, 4672, 4756, 4758, 4781, 4879, 5051</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSniperInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<WEAPON_TYPE>GUN_SN_RIFLE</WEAPON_TYPE>
 		</AND>
 	</Filter>
 	<Filter name="HasM203InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5724, 5725, 5727, 5779, 5780, 5782, 5786</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM79InHand">
 		<AND>
-			<HANDPOS op="in">40, 5721, 5722, 5759</HANDPOS>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
+			<HANDPOS op="in">40, 5721, 5722, 5759, 5777</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasRGMInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5783</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasGM94InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5723, 5778, 5785</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasXM25InHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5756</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMilkorInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5726, 5781, 5784</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasRocketRifleInHand">
 		<AND>
+			<WEAPON_TWOHANDED>1</WEAPON_TWOHANDED>
 			<HANDPOS op="in">55, 65</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="Has38SpecialInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5, 6, 4004, 4010, 4011, 4027, 4028, 4040, 4046, 4049, 4071, 4076, 4077, 4078, 4092, 4093</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="Has38SpecialInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">5, 6, 4004, 4010, 4011, 4027, 4028, 4040, 4046, 4049, 4071, 4076, 4077, 4078, 4092, 4093</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2116,11 +2333,13 @@
 	</Filter>
 	<Filter name="HasMR96InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4002, 4008, 4025</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMR96InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4002, 4008, 4025</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2132,11 +2351,13 @@
 	</Filter>
 	<Filter name="HasPythonInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4003, 4005, 4006, 4007, 4020, 4022, 4023, 4024, 4037, 4038, 4039, 4047</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPythonInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4003, 4005, 4006, 4007, 4020, 4022, 4023, 4024, 4037, 4038, 4039, 4047</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2148,11 +2369,13 @@
 	</Filter>
 	<Filter name="HasAnacondaInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4044</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAnacondaInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4044</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2164,11 +2387,13 @@
 	</Filter>
 	<Filter name="HasRedhawkInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4041</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasRedhawkInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4041</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2180,11 +2405,13 @@
 	</Filter>
 	<Filter name="HasAlaskanInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4051, 4055, 4061, 4097</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAlaskanInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4051, 4055, 4061, 4097</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2196,11 +2423,13 @@
 	</Filter>
 	<Filter name="HasM29InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4042, 4048, 4081, 4082, 4083</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM29InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4042, 4048, 4081, 4082, 4083</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2212,11 +2441,13 @@
 	</Filter>
 	<Filter name="HasM29SATANInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4043</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM29SATANInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4043</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2228,11 +2459,13 @@
 	</Filter>
 	<Filter name="HasHartfordInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">66, 4009, 4054, 4056, 4085, 4086, 4091, 4096</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHartfordInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">66, 4009, 4054, 4056, 4085, 4086, 4091, 4096</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2244,11 +2477,13 @@
 	</Filter>
 	<Filter name="HasM83PremierInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4052, 4062</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM83PremierInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4052, 4062</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2260,11 +2495,13 @@
 	</Filter>
 	<Filter name="HasMakarovInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4141, 4142, 4143, 4144, 4145, 4181, 4183, 4189, 4396</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMakarovInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4141, 4142, 4143, 4144, 4145, 4181, 4183, 4189, 4396</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2276,11 +2513,13 @@
 	</Filter>
 	<Filter name="HasTokarevInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4184, 4241, 4242, 4246, 4247, 4257, 4286</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasTokarevInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4184, 4241, 4242, 4246, 4247, 4257, 4286</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2292,11 +2531,13 @@
 	</Filter>
 	<Filter name="HasHiPowerInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4112, 4126, 4167, 4168, 4299, 4300</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasHiPowerInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4112, 4126, 4167, 4168, 4299, 4300</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2308,11 +2549,13 @@
 	</Filter>
 	<Filter name="HasLugerInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4116, 4117, 4153, 4154, 4243, 4244, 4248, 4249, 4256, 4707</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasLugerInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4116, 4117, 4153, 4154, 4243, 4244, 4248, 4249, 4256, 4707</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2324,11 +2567,13 @@
 	</Filter>
 	<Filter name="HasP7M8InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4102, 4182, 4188, 4211</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasP7M8InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4102, 4182, 4188, 4211</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2340,11 +2585,13 @@
 	</Filter>
 	<Filter name="HasBeretta92InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">3, 4118, 4122, 4166, 4186, 4187, 4296</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasBeretta92InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">3, 4118, 4122, 4166, 4186, 4187, 4296</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2356,11 +2603,13 @@
 	</Filter>
 	<Filter name="HasFNPRO9InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">1, 2, 4101, 4127, 4152, 4165, 4169, 4176, 4177, 4194, 4195, 4204, 4216, 4222, 4226, 4227, 4232, 4327</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasFNPRO9InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">1, 2, 4101, 4127, 4152, 4165, 4169, 4176, 4177, 4194, 4195, 4204, 4216, 4222, 4226, 4227, 4232, 4327</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2372,11 +2621,13 @@
 	</Filter>
 	<Filter name="HasP226InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4113, 4115, 4124, 4172, 4173, 4178, 4196, 4245, 4250</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasP226InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4113, 4115, 4124, 4172, 4173, 4178, 4196, 4245, 4250</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2388,11 +2639,13 @@
 	</Filter>
 	<Filter name="HasP226LInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4119, 4123, 4128, 4129, 4162, 4192</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasP226LInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4119, 4123, 4128, 4129, 4162, 4192</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2404,11 +2657,13 @@
 	</Filter>
 	<Filter name="HasP226SASInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4103, 4114, 4151, 4161</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasP226SASInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4103, 4114, 4151, 4161</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2420,11 +2675,13 @@
 	</Filter>
 	<Filter name="HasM1911InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">8, 4155, 4185</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM1911InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">8, 4155, 4185</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2436,11 +2693,13 @@
 	</Filter>
 	<Filter name="HasM1911HCInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4202</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM1911HCInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4202</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2452,11 +2711,13 @@
 	</Filter>
 	<Filter name="HasDeltaEliteInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4125, 4130, 4163, 4191, 4193, 4205</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDeltaEliteInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4125, 4130, 4163, 4191, 4193, 4205</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2468,11 +2729,13 @@
 	</Filter>
 	<Filter name="HasEclipseProInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">-1</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasEclipseProInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">-1</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2484,11 +2747,13 @@
 	</Filter>
 	<Filter name="HasMk23InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4138, 4139, 4170, 4171, 4179, 4203, 4206, 4231</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMk23InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4138, 4139, 4170, 4171, 4179, 4203, 4206, 4231</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2500,11 +2765,13 @@
 	</Filter>
 	<Filter name="HasFN57InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4157, 4158, 4221</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasFN57InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4157, 4158, 4221</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2516,11 +2783,13 @@
 	</Filter>
 	<Filter name="HasGyurzaInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4261</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasGyurzaInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4261</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2532,11 +2801,13 @@
 	</Filter>
 	<Filter name="HasG11PDWInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4236</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasG11PDWInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4236</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2548,11 +2819,13 @@
 	</Filter>
 	<Filter name="HasWildeyInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4293</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasWildeyInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4293</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2564,11 +2837,13 @@
 	</Filter>
 	<Filter name="HasAutomag5InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4283</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAutomag5InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4283</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2580,11 +2855,13 @@
 	</Filter>
 	<Filter name="HasAutomag3InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">56, 4159, 4160, 4223, 4291</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAutomag3InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">56, 4159, 4160, 4223, 4291</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2596,11 +2873,13 @@
 	</Filter>
 	<Filter name="HasCMMGInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">-1</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasCMMGInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">-1</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2612,11 +2891,13 @@
 	</Filter>
 	<Filter name="HasOA93InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4399</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasOA93InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4399</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2628,11 +2909,13 @@
 	</Filter>
 	<Filter name="HasContenderInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">-1</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasContenderInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">-1</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2644,11 +2927,13 @@
 	</Filter>
 	<Filter name="HasDartGunInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">61, 4136, 4137, 4156</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDartGunInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">61, 4136, 4137, 4156</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2660,11 +2945,13 @@
 	</Filter>
 	<Filter name="HasShortyInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5662, 5757</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasShortyInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">5662, 5757</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2676,11 +2963,13 @@
 	</Filter>
 	<Filter name="HasDesertEagle357InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">7</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDesertEagle357InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">7</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2692,11 +2981,13 @@
 	</Filter>
 	<Filter name="HasDesertEagle44InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4276</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDesertEagle44InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4276</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2708,11 +2999,13 @@
 	</Filter>
 	<Filter name="HasLARGrizzlyInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4210, 4272, 4282, 4292</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasLARGrizzlyInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4210, 4272, 4282, 4292</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2724,11 +3017,13 @@
 	</Filter>
 	<Filter name="HasDesertEagle50InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4281</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDesertEagle50InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4281</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2740,11 +3035,13 @@
 	</Filter>
 	<Filter name="HasSW500InHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4045, 4053, 4063, 4087</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSW500InLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4045, 4053, 4063, 4087</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2756,11 +3053,13 @@
 	</Filter>
 	<Filter name="HasPepperSprayInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">-1</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPepperSprayInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">-1</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2772,11 +3071,13 @@
 	</Filter>
 	<Filter name="Has93RInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4, 4304</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="Has93RInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4, 4304</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2788,11 +3089,13 @@
 	</Filter>
 	<Filter name="HasCalicoInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">67</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasCalicoInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">67</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2804,11 +3107,13 @@
 	</Filter>
 	<Filter name="HasStechkinMPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4347, 4348, 4397</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasStechkinMPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4347, 4348, 4397</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2820,11 +3125,13 @@
 	</Filter>
 	<Filter name="HasPP93MPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4344, 4350</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasPP93MPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4344, 4350</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2836,11 +3143,13 @@
 	</Filter>
 	<Filter name="HasAEK919KMPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4342, 4382, 4387</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAEK919KMPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4342, 4382, 4387</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2852,11 +3161,13 @@
 	</Filter>
 	<Filter name="HasVereskMPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4542</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasVereskMPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4542</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2868,11 +3179,13 @@
 	</Filter>
 	<Filter name="HasVZ82MPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4319, 4346, 4356, 4482, 4486</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasVZ82MPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4319, 4346, 4356, 4482, 4486</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2884,11 +3197,13 @@
 	</Filter>
 	<Filter name="HasAgramMPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4311, 4312, 4313</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasAgramMPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4311, 4312, 4313</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2900,11 +3215,13 @@
 	</Filter>
 	<Filter name="HasM10MPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4308, 4352, 4362</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasM10MPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4308, 4352, 4362</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2916,11 +3233,13 @@
 	</Filter>
 	<Filter name="HasMicroUziMPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4316</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMicroUziMPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4316</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2932,11 +3251,13 @@
 	</Filter>
 	<Filter name="HasMiniUziMPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4318, 4354, 4468</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMiniUziMPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4318, 4354, 4468</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2948,11 +3269,13 @@
 	</Filter>
 	<Filter name="HasTMPMPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">4310, 4314, 4323, 4392</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasTMPMPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">4310, 4314, 4323, 4392</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2964,12 +3287,14 @@
 	</Filter>
 	<Filter name="HasMP7MPInHand">
 		<AND>
-			<HANDPOS op="in">4374, 4537</HANDPOS>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
+			<HANDPOS op="in">4325, 4329, 4368, 4374, 4376, 4537</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMP7MPInLeftHand">
 		<AND>
-			<SECONDHANDPOS op="in">4374, 4537</SECONDHANDPOS>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
+			<SECONDHANDPOS op="in">4325, 4329, 4368, 4374, 4376, 4537</SECONDHANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasDualRightMP7MP">
@@ -2980,11 +3305,13 @@
 	</Filter>
 	<Filter name="HasJatimaticMPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">-1</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasJatimaticMPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">-1</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -2996,11 +3323,13 @@
 	</Filter>
 	<Filter name="HasMiniSAFMPInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">9, 4306, 4364, 4455, 4457</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMiniSAFMPInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">9, 4306, 4364, 4455, 4457</SECONDHANDPOS>
 		</AND>
 	</Filter>
@@ -3012,11 +3341,13 @@
 	</Filter>
 	<Filter name="HasSawnOffInHand">
 		<AND>
+			<WEAPON_TWOHANDED>0</WEAPON_TWOHANDED>
 			<HANDPOS op="in">5661, 5689, 5696, 5758, 5777</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasSawnOffInLeftHand">
 		<AND>
+			<LEFT_WEAPON_TWOHANDED>0</LEFT_WEAPON_TWOHANDED>
 			<SECONDHANDPOS op="in">5661, 5689, 5696, 5758, 5777</SECONDHANDPOS>
 		</AND>
 	</Filter>
