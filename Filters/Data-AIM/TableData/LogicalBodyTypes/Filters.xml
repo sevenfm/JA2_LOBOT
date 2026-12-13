@@ -92,39 +92,39 @@
 	</Filter>
 	<Filter name="HasBluntMeleeWeaponInHand">
 		<AND>
-			<HANDPOS op="in">5811, 5812, 5825, 5826, 5831, 5833, 5841, 5842, 5843</HANDPOS>
+			<HANDPOS op="in">5811, 5812, 5821, 5822, 5823, 5824, 5825, 5826, 5831, 5833, 5841, 5842, 5843</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="CamoPants">
 		<OR>
-			<LEGPOS op="in">2901, 2902, 2903, 2904, 2905, 2927, 2928, 2929, 2933, 2934, 2935, 2939, 2940, 2941, 2942, 2943, 2944, 2948, 2949, 2950, 2954, 2955, 2956, 2963, 2964, 2965</LEGPOS>
-			<LEGPOSATTACHMENT0 op="in">2986</LEGPOSATTACHMENT0>
-			<LEGPOSATTACHMENT1 op="in">2986</LEGPOSATTACHMENT1>
-			<LEGPOSATTACHMENT2 op="in">2986</LEGPOSATTACHMENT2>
-			<LEGPOSATTACHMENT3 op="in">2986</LEGPOSATTACHMENT3>
+			<LEGPOS op="in">2901, 2905, 2927, 2928, 2929, 2930, 2931, 2932, 2939, 2940, 2941, 2960, 2961, 2962</LEGPOS>
+			<LEGPOSATTACHMENT0 op="in">-1</LEGPOSATTACHMENT0>
+			<LEGPOSATTACHMENT1 op="in">-1</LEGPOSATTACHMENT1>
+			<LEGPOSATTACHMENT2 op="in">-1</LEGPOSATTACHMENT2>
+			<LEGPOSATTACHMENT3 op="in">-1</LEGPOSATTACHMENT3>
 		</OR>
 	</Filter>
 	<Filter name="CamoLongsleeves">
 		<OR>
-			<VESTPOS op="in">2701, 2702, 2703, 2705, 2706, 2738, 2742, 2748, 2749, 2750, 2760, 2761, 2762</VESTPOS>
-			<VESTPOSATTACHMENT0 op="in">1321, 2734, 2735, 2736</VESTPOSATTACHMENT0>
-			<VESTPOSATTACHMENT1 op="in">1321, 2734, 2735, 2736</VESTPOSATTACHMENT1>
-			<VESTPOSATTACHMENT2 op="in">1321, 2734, 2735, 2736</VESTPOSATTACHMENT2>
-			<VESTPOSATTACHMENT3 op="in">1321, 2734, 2735, 2736</VESTPOSATTACHMENT3>
+			<VESTPOS op="in">2701, 2706, 2707, 2738, 2742, 2748, 2749, 2750, 2760, 2761, 2762, 2772, 2773, 2774, 2796, 2797, 2798, 2817, 2818, 2819, 2835, 2836, 2837, 2856, 2857, 2858, 2874, 2875, 2876, 2886, 2887, 2888</VESTPOS>
+			<VESTPOSATTACHMENT0 op="in">-1</VESTPOSATTACHMENT0>
+			<VESTPOSATTACHMENT1 op="in">-1</VESTPOSATTACHMENT1>
+			<VESTPOSATTACHMENT2 op="in">-1</VESTPOSATTACHMENT2>
+			<VESTPOSATTACHMENT3 op="in">-1</VESTPOSATTACHMENT3>
 		</OR>
 	</Filter>
 	<Filter name="DesertCamoPants">
 		<OR>
-			<LEGPOS op="in">2907</LEGPOS>
-			<LEGPOSATTACHMENT0 op="in">2988</LEGPOSATTACHMENT0>
-			<LEGPOSATTACHMENT1 op="in">2988</LEGPOSATTACHMENT1>
-			<LEGPOSATTACHMENT2 op="in">2988</LEGPOSATTACHMENT2>
-			<LEGPOSATTACHMENT3 op="in">2988</LEGPOSATTACHMENT3>
+			<LEGPOS op="in">2903, 2907, 2933, 2934, 2935, 2942, 2943, 2944, 2963, 2964, 2965</LEGPOS>
+			<LEGPOSATTACHMENT0 op="in">-1</LEGPOSATTACHMENT0>
+			<LEGPOSATTACHMENT1 op="in">-1</LEGPOSATTACHMENT1>
+			<LEGPOSATTACHMENT2 op="in">-1</LEGPOSATTACHMENT2>
+			<LEGPOSATTACHMENT3 op="in">-1</LEGPOSATTACHMENT3>
 		</OR>
 	</Filter>
 	<Filter name="DesertCamoLongsleeves">
 		<OR>
-			<VESTPOS op="in">2740, 2744, 2754, 2755, 2756, 2766, 2767, 2768</VESTPOS>
+			<VESTPOS op="in">2703, 2740, 2744, 2754, 2755, 2756, 2766, 2767, 2768, 2778, 2779, 2780, 2802, 2803, 2804, 2823, 2824, 2825, 2841, 2842, 2843, 2862, 2863, 2864, 2880, 2881, 2882, 2892, 2893, 2894</VESTPOS>
 			<VESTPOSATTACHMENT0 op="in">-1</VESTPOSATTACHMENT0>
 			<VESTPOSATTACHMENT1 op="in">-1</VESTPOSATTACHMENT1>
 			<VESTPOSATTACHMENT2 op="in">-1</VESTPOSATTACHMENT2>
@@ -133,16 +133,16 @@
 	</Filter>
 	<Filter name="UrbanCamoPants">
 		<OR>
-			<LEGPOS op="in">-1</LEGPOS>
-			<LEGPOSATTACHMENT0 op="in">2987</LEGPOSATTACHMENT0>
-			<LEGPOSATTACHMENT1 op="in">2987</LEGPOSATTACHMENT1>
-			<LEGPOSATTACHMENT2 op="in">2987</LEGPOSATTACHMENT2>
-			<LEGPOSATTACHMENT3 op="in">2987</LEGPOSATTACHMENT3>
+			<LEGPOS op="in">2902, 2924, 2925, 2926</LEGPOS>
+			<LEGPOSATTACHMENT0 op="in">-1</LEGPOSATTACHMENT0>
+			<LEGPOSATTACHMENT1 op="in">-1</LEGPOSATTACHMENT1>
+			<LEGPOSATTACHMENT2 op="in">-1</LEGPOSATTACHMENT2>
+			<LEGPOSATTACHMENT3 op="in">-1</LEGPOSATTACHMENT3>
 		</OR>
 	</Filter>
 	<Filter name="UrbanCamoLongsleeves">
 		<OR>
-			<VESTPOS op="in">2739, 2743, 2751, 2752, 2753, 2763, 2764, 2765</VESTPOS>
+			<VESTPOS op="in">2702, 2739, 2743, 2751, 2752, 2753, 2763, 2764, 2765, 2775, 2776, 2777, 2799, 2800, 2801, 2820, 2821, 2822, 2838, 2839, 2840, 2859, 2860, 2861, 2877, 2878, 2879, 2889, 2890, 2891</VESTPOS>
 			<VESTPOSATTACHMENT0 op="in">-1</VESTPOSATTACHMENT0>
 			<VESTPOSATTACHMENT1 op="in">-1</VESTPOSATTACHMENT1>
 			<VESTPOSATTACHMENT2 op="in">-1</VESTPOSATTACHMENT2>
@@ -151,29 +151,29 @@
 	</Filter>
 	<Filter name="GhilliePants">
 		<OR>
-			<LEGPOS op="in">-1</LEGPOS>
-			<LEGPOSATTACHMENT0 op="in">1331, 1332, 1336, 1337, 2997, 3000</LEGPOSATTACHMENT0>
-			<LEGPOSATTACHMENT1 op="in">1331, 1332, 1336, 1337, 2997, 3000</LEGPOSATTACHMENT1>
-			<LEGPOSATTACHMENT2 op="in">1331, 1332, 1336, 1337, 2997, 3000</LEGPOSATTACHMENT2>
-			<LEGPOSATTACHMENT3 op="in">1331, 1332, 1336, 1337, 2997, 3000</LEGPOSATTACHMENT3>
+			<LEGPOS op="in">2997, 3000</LEGPOS>
+			<LEGPOSATTACHMENT0 op="in">2997, 3000</LEGPOSATTACHMENT0>
+			<LEGPOSATTACHMENT1 op="in">2997, 3000</LEGPOSATTACHMENT1>
+			<LEGPOSATTACHMENT2 op="in">2997, 3000</LEGPOSATTACHMENT2>
+			<LEGPOSATTACHMENT3 op="in">2997, 3000</LEGPOSATTACHMENT3>
 		</OR>
 	</Filter>
 	<Filter name="GhillieVest">
 		<OR>
-			<VESTPOS op="in">-1</VESTPOS>
-			<VESTPOSATTACHMENT0 op="in">1331, 1332, 1336, 1337, 2996, 2999</VESTPOSATTACHMENT0>
-			<VESTPOSATTACHMENT1 op="in">1331, 1332, 1336, 1337, 2996, 2999</VESTPOSATTACHMENT1>
-			<VESTPOSATTACHMENT2 op="in">1331, 1332, 1336, 1337, 2996, 2999</VESTPOSATTACHMENT2>
-			<VESTPOSATTACHMENT3 op="in">1331, 1332, 1336, 1337, 2996, 2999</VESTPOSATTACHMENT3>
+			<VESTPOS op="in">2996, 2999</VESTPOS>
+			<VESTPOSATTACHMENT0 op="in">2996, 2999</VESTPOSATTACHMENT0>
+			<VESTPOSATTACHMENT1 op="in">2996, 2999</VESTPOSATTACHMENT1>
+			<VESTPOSATTACHMENT2 op="in">2996, 2999</VESTPOSATTACHMENT2>
+			<VESTPOSATTACHMENT3 op="in">2996, 2999</VESTPOSATTACHMENT3>
 		</OR>
 	</Filter>
 	<Filter name="GhillieHood">
 		<OR>
-			<HELMETPOS op="in">-1</HELMETPOS>
-			<HELMETPOSATTACHMENT0 op="in">1331, 1332, 1336, 1337, 2995, 2998</HELMETPOSATTACHMENT0>
-			<HELMETPOSATTACHMENT1 op="in">1331, 1332, 1336, 1337, 2995, 2998</HELMETPOSATTACHMENT1>
-			<HELMETPOSATTACHMENT2 op="in">1331, 1332, 1336, 1337, 2995, 2998</HELMETPOSATTACHMENT2>
-			<HELMETPOSATTACHMENT3 op="in">1331, 1332, 1336, 1337, 2995, 2998</HELMETPOSATTACHMENT3>
+			<HELMETPOS op="in">2995, 2998</HELMETPOS>
+			<HELMETPOSATTACHMENT0 op="in">2995, 2998</HELMETPOSATTACHMENT0>
+			<HELMETPOSATTACHMENT1 op="in">2995, 2998</HELMETPOSATTACHMENT1>
+			<HELMETPOSATTACHMENT2 op="in">2995, 2998</HELMETPOSATTACHMENT2>
+			<HELMETPOSATTACHMENT3 op="in">2995, 2998</HELMETPOSATTACHMENT3>
 		</OR>
 	</Filter>
 	<Filter name="GhillieHoodAndPistolLeft">
@@ -393,9 +393,10 @@
 		</AND>
 	</Filter>
 	<Filter name="Longsleeves">
-		<AND>
-			<VESTPOS op="in">189, 2704, 2721, 2722, 2723, 2724, 2772, 2773, 2774, 2775, 2776, 2777, 2778, 2779, 2780, 2787, 2790, 2793, 2794, 2795, 2796, 2797, 2798, 2799, 2800, 2801, 2802, 2803, 2804, 2808, 2811, 2814, 2815, 2816, 2817, 2818, 2819, 2820, 2821, 2822, 2823, 2824, 2825, 2829, 2832, 2833, 2834, 2835, 2836, 2837, 2838, 2839, 2840, 2841, 2842, 2843</VESTPOS>
-		</AND>
+		<OR>
+			<VESTPOS op="in">189, 2704, 2715, 2716, 2721, 2722, 2723, 2724, 2731, 2784, 2785, 2786, 2895, 2896, 2897</VESTPOS>
+			<UNDERARMOR_SHIRT>1</UNDERARMOR_SHIRT>
+		</OR>
 	</Filter>
 	<Filter name="LongsleevesAndPistolLeft">
 		<AND>
@@ -480,9 +481,10 @@
 		</AND>
 	</Filter>
 	<Filter name="DressUniformPants">
-		<AND>
-			<VESTPOS op="in">-1</VESTPOS>
-		</AND>
+		<OR>
+			<LEGPOS op="in">-1</LEGPOS>
+			<VESTPOS op="in">2728</VESTPOS>
+		</OR>
 	</Filter>
 	<Filter name="DressUniformPantsAndPistolLeft">
 		<AND>
@@ -510,7 +512,7 @@
 	</Filter>
 	<Filter name="KevlarLeggings">
 		<AND>
-			<LEGPOS op="in">2908, 2924, 2925, 2926, 2930, 2931, 2932</LEGPOS>
+			<LEGPOS op="in">2921, 2922, 2923, 2924, 2925, 2926, 2927, 2928, 2929, 2930, 2931, 2932, 2933, 2934, 2935</LEGPOS>
 		</AND>
 	</Filter>
 	<Filter name="KevlarLeggingsAndPistolLeft">
@@ -539,7 +541,7 @@
 	</Filter>
 	<Filter name="SpectraLeggings">
 		<AND>
-			<LEGPOS op="in">2936, 2937, 2938, 2951, 2952, 2953</LEGPOS>
+			<LEGPOS op="in">2936, 2937, 2938, 2939, 2940, 2941, 2942, 2943, 2944</LEGPOS>
 		</AND>
 	</Filter>
 	<Filter name="SpectraLeggingsAndPistolLeft">
@@ -568,7 +570,7 @@
 	</Filter>
 	<Filter name="TwaronLeggings">
 		<AND>
-			<LEGPOS op="in">-1</LEGPOS>
+			<LEGPOS op="in">2945, 2946, 2947, 2948, 2949, 2950, 2951, 2952, 2953, 2954, 2955, 2956</LEGPOS>
 		</AND>
 	</Filter>
 	<Filter name="TwaronLeggingsAndPistolLeft">
@@ -597,7 +599,7 @@
 	</Filter>
 	<Filter name="DyneemaLeggings">
 		<AND>
-			<LEGPOS op="in">2960, 2961, 2962</LEGPOS>
+			<LEGPOS op="in">2957, 2958, 2959, 2960, 2961, 2962, 2963, 2964, 2965</LEGPOS>
 		</AND>
 	</Filter>
 	<Filter name="DyneemaLeggingsAndPistolLeft">
@@ -626,7 +628,7 @@
 	</Filter>
 	<Filter name="SWATLeggings">
 		<AND>
-			<LEGPOS op="in">2978</LEGPOS>
+			<LEGPOS op="in">2904, 2910, 2978, 2979, 2980</LEGPOS>
 		</AND>
 	</Filter>
 	<Filter name="SWATLeggingsAndPistolLeft">
@@ -684,7 +686,7 @@
 	</Filter>
 	<Filter name="Helmet">
 		<AND>
-			<HELMETPOS op="in">2644, 2645, 2646</HELMETPOS>
+			<HELMETPOS op="in">2610, 2620</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="HelmetAndPistolLeft">
@@ -714,10 +716,10 @@
 	<Filter name="CamoHelmet">
 		<OR>
 			<HELMETPOS op="in">2635, 2636, 2637</HELMETPOS>
-			<HELMETPOSATTACHMENT0 op="in">1301, 1302, 1303, 1304, 1305, 1306, 1307, 1311, 1312, 1316, 1317, 1318, 2607, 2608, 2609</HELMETPOSATTACHMENT0>
-			<HELMETPOSATTACHMENT1 op="in">1301, 1302, 1303, 1304, 1305, 1306, 1307, 1311, 1312, 1316, 1317, 1318, 2607, 2608, 2609</HELMETPOSATTACHMENT1>
-			<HELMETPOSATTACHMENT2 op="in">1301, 1302, 1303, 1304, 1305, 1306, 1307, 1311, 1312, 1316, 1317, 1318, 2607, 2608, 2609</HELMETPOSATTACHMENT2>
-			<HELMETPOSATTACHMENT3 op="in">1301, 1302, 1303, 1304, 1305, 1306, 1307, 1311, 1312, 1316, 1317, 1318, 2607, 2608, 2609</HELMETPOSATTACHMENT3>
+			<HELMETPOSATTACHMENT0 op="in">1301, 1302, 1304</HELMETPOSATTACHMENT0>
+			<HELMETPOSATTACHMENT1 op="in">1301, 1302, 1304</HELMETPOSATTACHMENT1>
+			<HELMETPOSATTACHMENT2 op="in">1301, 1302, 1304</HELMETPOSATTACHMENT2>
+			<HELMETPOSATTACHMENT3 op="in">1301, 1302, 1304</HELMETPOSATTACHMENT3>
 		</OR>
 	</Filter>
 	<Filter name="CamoHelmetAndPistolLeft">
@@ -746,7 +748,7 @@
 	</Filter>
 	<Filter name="SteelHelmet">
 		<AND>
-			<HELMETPOS op="in">2665, 2666, 2667</HELMETPOS>
+			<HELMETPOS op="in">2632, 2633, 2634, 2638, 2639, 2640, 2659, 2660, 2661, 2662, 2663, 2664, 2665, 2666, 2667</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="SteelHelmetAndPistolLeft">
@@ -775,7 +777,7 @@
 	</Filter>
 	<Filter name="KevlarHelmet">
 		<AND>
-			<HELMETPOS op="in">2656, 2657, 2658</HELMETPOS>
+			<HELMETPOS op="in">2641, 2642, 2643, 2644, 2645, 2646</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="KevlarHelmetAndPistolLeft">
@@ -862,7 +864,7 @@
 	</Filter>
 	<Filter name="TwaronHelmet">
 		<AND>
-			<HELMETPOS op="in">-1</HELMETPOS>
+			<HELMETPOS op="in">2650, 2651, 2652, 2656, 2657, 2658</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="TwaronHelmetAndPistolLeft">
@@ -891,7 +893,7 @@
 	</Filter>
 	<Filter name="DyneemaHelmet">
 		<AND>
-			<HELMETPOS op="in">-1</HELMETPOS>
+			<HELMETPOS op="in">2653, 2654, 2655</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="DyneemaHelmetAndPistolLeft">
@@ -919,9 +921,14 @@
 		</AND>
 	</Filter>
 	<Filter name="Kneepads">
-		<AND>
-			<LEGPOS op="in">-1</LEGPOS>
-		</AND>
+		<OR>
+			<LEGPOS op="in">2986, 2987, 2988</LEGPOS>
+			<LEGPOSATTACHMENT0 op="in">2986, 2987, 2988</LEGPOSATTACHMENT0>
+			<LEGPOSATTACHMENT1 op="in">2986, 2987, 2988</LEGPOSATTACHMENT1>
+			<LEGPOSATTACHMENT2 op="in">2986, 2987, 2988</LEGPOSATTACHMENT2>
+			<LEGPOSATTACHMENT3 op="in">2986, 2987, 2988</LEGPOSATTACHMENT3>
+			<KNEEPADS>1</KNEEPADS>
+		</OR>
 	</Filter>
 	<Filter name="KneepadsAndPistolLeft">
 		<AND>
@@ -949,7 +956,7 @@
 	</Filter>
 	<Filter name="Holster">
 		<AND>
-			<RTHIGHPOCKPOS op="in">428, 601, 602, 603, 604, 605, 606, 607, 608, 609, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 641, 642, 643, 644, 648, 650, 651, 652, 653, 654, 655, 916, 917, 918, 945</RTHIGHPOCKPOS>
+			<RTHIGHPOCKPOS op="in">601, 602, 603, 604, 605, 606, 607, 608, 609, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 641, 642, 643, 644, 648, 650, 651, 652, 653, 654, 655, 916, 917, 918, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994</RTHIGHPOCKPOS>
 		</AND>
 	</Filter>
 	<Filter name="HolsterAndPistolLeft">
@@ -978,7 +985,7 @@
 	</Filter>
 	<Filter name="LeftHolster">
 		<AND>
-			<LTHIGHPOCKPOS op="in">428, 601, 602, 603, 604, 605, 606, 607, 608, 609, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 641, 642, 643, 644, 648, 650, 651, 652, 653, 654, 655, 916, 917, 918, 945</LTHIGHPOCKPOS>
+			<LTHIGHPOCKPOS op="in">601, 602, 603, 604, 605, 606, 607, 608, 609, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 641, 642, 643, 644, 648, 650, 651, 652, 653, 654, 655, 916, 917, 918, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994</LTHIGHPOCKPOS>
 		</AND>
 	</Filter>
 	<Filter name="LeftHolsterAndPistolLeft">
@@ -1007,12 +1014,12 @@
 	</Filter>
 	<Filter name="MedRadioSet">
 		<AND>
-			<CPACKPOCKPOS op="in">484, 485, 523, 533, 541, 543, 571, 598, 599</CPACKPOCKPOS>
+			<CPACKPOCKPOS op="in">484, 485</CPACKPOCKPOS>
 		</AND>
 	</Filter>
 	<Filter name="CombatPack">
 		<AND>
-			<CPACKPOCKPOS op="in">442, 482, 511, 521, 525, 527, 529, 531, 535, 539, 545, 547, 549, 551, 553, 555, 557, 559, 561, 563, 565, 567, 569, 573, 575, 577, 579, 581, 587, 600, 936</CPACKPOCKPOS>
+			<CPACKPOCKPOS op="in">539, 541, 543, 545, 547, 549, 551, 553, 555, 557, 559, 561, 563, 565, 567, 571, 573, 575, 577, 579, 581, 936</CPACKPOCKPOS>
 			<WEARING_BACKPACK>0</WEARING_BACKPACK>
 		</AND>
 	</Filter>
@@ -1068,7 +1075,7 @@
 	</Filter>
 	<Filter name="HasSPAS15InHand">
 		<AND>
-			<HANDPOS op="in">5635, 5636</HANDPOS>
+			<HANDPOS op="in">5635</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasUSAS12DrumInHand">
@@ -1103,7 +1110,7 @@
 	</Filter>
 	<Filter name="HasSPAS12InHand">
 		<AND>
-			<HANDPOS op="in">5631, 5632, 5633, 5634</HANDPOS>
+			<HANDPOS op="in">5631, 5632, 5633, 5634, 5636</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasShotgunInHand">
@@ -1188,7 +1195,7 @@
 	</Filter>
 	<Filter name="HasVZ58InHand">
 		<AND>
-			<HANDPOS op="in">5372, 5373</HANDPOS>
+			<HANDPOS op="in">5372</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasRK62InHand">
@@ -1528,7 +1535,7 @@
 	</Filter>
 	<Filter name="HasAKInHand">
 		<AND>
-			<HANDPOS op="in">5355, 5491</HANDPOS>
+			<HANDPOS op="in">5355, 5373, 5491</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasARInHand">
@@ -3180,7 +3187,7 @@
 	</Filter>
 	<Filter name="BooneyHat">
 		<AND>
-			<HELMETPOS op="in">2603, 2604, 2610</HELMETPOS>
+			<HELMETPOS op="in">2603, 2604, 2619</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="BooneyHatAndPistolLeft">
@@ -3209,7 +3216,7 @@
 	</Filter>
 	<Filter name="Ballcap">
 		<AND>
-			<HELMETPOS op="in">2601, 2602</HELMETPOS>
+			<HELMETPOS op="in">2601, 2602, 2609</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="BallcapAndPistolLeft">
@@ -3238,7 +3245,7 @@
 	</Filter>
 	<Filter name="Balaclava">
 		<OR>
-			<HELMETPOS op="in">-1</HELMETPOS>
+			<HELMETPOS op="in">2607, 2608</HELMETPOS>
 			<HELMETPOSATTACHMENT0 op="in">-1</HELMETPOSATTACHMENT0>
 			<HELMETPOSATTACHMENT1 op="in">-1</HELMETPOSATTACHMENT1>
 			<HELMETPOSATTACHMENT2 op="in">-1</HELMETPOSATTACHMENT2>
@@ -3300,7 +3307,7 @@
 	</Filter>
 	<Filter name="USOfficerHat">
 		<AND>
-			<HELMETPOS op="in">2614, 2618</HELMETPOS>
+			<HELMETPOS op="in">2614</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="USOfficerHatAndPistolLeft">
@@ -3329,7 +3336,7 @@
 	</Filter>
 	<Filter name="USSROfficerHat">
 		<AND>
-			<HELMETPOS op="in">-1</HELMETPOS>
+			<HELMETPOS op="in">2618</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="USSROfficerHatAndPistolLeft">
@@ -3387,7 +3394,7 @@
 	</Filter>
 	<Filter name="BlackCap">
 		<AND>
-			<HELMETPOS op="in">-1</HELMETPOS>
+			<HELMETPOS op="in">2606</HELMETPOS>
 		</AND>
 	</Filter>
 	<Filter name="BlackCapAndPistolLeft">
@@ -3474,7 +3481,7 @@
 	</Filter>
 	<Filter name="KevlarVest">
 		<AND>
-			<VESTPOS op="in">2745, 2746, 2747, 2748, 2749, 2750, 2751, 2752, 2753, 2754, 2755, 2756, 2757, 2758, 2759, 2760, 2761, 2762, 2763, 2764, 2765, 2766, 2767, 2768, 2784, 2785, 2786, 2788, 2789, 2791, 2792, 2809, 2810, 2812, 2813, 2851, 2852</VESTPOS>
+			<VESTPOS op="in">189, 2722, 2723, 2724, 2734, 2735, 2736, 2745, 2746, 2747, 2748, 2749, 2750, 2751, 2752, 2753, 2754, 2755, 2756, 2781, 2782, 2783, 2784, 2785, 2786, 2787, 2788, 2789, 2790, 2791, 2792, 2793, 2794, 2795, 2796, 2797, 2798, 2799, 2800, 2801, 2802, 2803, 2804</VESTPOS>
 		</AND>
 	</Filter>
 	<Filter name="KevlarVestAndPistolLeft">
@@ -3503,7 +3510,7 @@
 	</Filter>
 	<Filter name="SpectraVest">
 		<AND>
-			<VESTPOS op="in">2826, 2827, 2828, 2830, 2831, 2847, 2848, 2849, 2850, 2853, 2854, 2855, 2856, 2857, 2858, 2859, 2860, 2861, 2862, 2863, 2864, 2868, 2869, 2870, 2871, 2872, 2873, 2874, 2875, 2876, 2877, 2878, 2879, 2880, 2881, 2882, 2883, 2884, 2885, 2886, 2887, 2888, 2889, 2890, 2891, 2892, 2893, 2894</VESTPOS>
+			<VESTPOS op="in">2741, 2742, 2743, 2744, 2826, 2827, 2828, 2829, 2830, 2831, 2832, 2833, 2834, 2835, 2836, 2837, 2838, 2839, 2840, 2841, 2842, 2843</VESTPOS>
 		</AND>
 	</Filter>
 	<Filter name="SpectraVestAndPistolLeft">
@@ -3532,7 +3539,7 @@
 	</Filter>
 	<Filter name="FlakVest">
 		<AND>
-			<VESTPOS op="in">-1</VESTPOS>
+			<VESTPOS op="in">2769, 2770, 2771, 2772, 2773, 2774, 2775, 2776, 2777, 2778, 2779, 2780</VESTPOS>
 		</AND>
 	</Filter>
 	<Filter name="FlakVestAndPistolLeft">
@@ -3561,7 +3568,7 @@
 	</Filter>
 	<Filter name="GuardianVest">
 		<AND>
-			<VESTPOS op="in">2737, 2738, 2739, 2740, 2741, 2742, 2743, 2744, 2805, 2806, 2807</VESTPOS>
+			<VESTPOS op="in">2757, 2758, 2759, 2760, 2761, 2762, 2763, 2764, 2765, 2766, 2767, 2768, 2805, 2806, 2807, 2808, 2809, 2810, 2811, 2812, 2813, 2814, 2815, 2816, 2817, 2818, 2819, 2820, 2821, 2822, 2823, 2824, 2825, 2883, 2884, 2885, 2886, 2887, 2888, 2889, 2890, 2891, 2892, 2893, 2894</VESTPOS>
 		</AND>
 	</Filter>
 	<Filter name="GuardianVestAndPistolLeft">
@@ -3648,7 +3655,7 @@
 	</Filter>
 	<Filter name="TwaronVest">
 		<AND>
-			<VESTPOS op="in">-1</VESTPOS>
+			<VESTPOS op="in">2737, 2738, 2739, 2740, 2844, 2845, 2846, 2847, 2848, 2849, 2850, 2851, 2852, 2853, 2854, 2855, 2856, 2857, 2858, 2859, 2860, 2861, 2862, 2863, 2864</VESTPOS>
 		</AND>
 	</Filter>
 	<Filter name="TwaronVestAndPistolLeft">
@@ -3677,7 +3684,7 @@
 	</Filter>
 	<Filter name="DyneemaVest">
 		<AND>
-			<VESTPOS op="in">-1</VESTPOS>
+			<VESTPOS op="in">2865, 2866, 2867, 2868, 2869, 2870, 2871, 2872, 2873, 2874, 2875, 2876, 2877, 2878, 2879, 2880, 2881, 2882</VESTPOS>
 		</AND>
 	</Filter>
 	<Filter name="DyneemaVestAndPistolLeft">
@@ -3711,7 +3718,7 @@
 	</Filter>
 	<Filter name="EODpants">
 		<AND>
-			<LEGPOS op="in">2975, 2976, 2977, 2979, 2980</LEGPOS>
+			<LEGPOS op="in">2975, 2976, 2977</LEGPOS>
 		</AND>
 	</Filter>
 	<Filter name="EODhelmet">
@@ -3806,8 +3813,8 @@
 	</Filter>
 	<Filter name="Gasmask">
 		<OR>
-			<HEAD1POS op="in">452, 453</HEAD1POS>
-			<HEAD2POS op="in">452, 453</HEAD2POS>
+			<HEAD1POS op="in">451, 452, 453</HEAD1POS>
+			<HEAD2POS op="in">451, 452, 453</HEAD2POS>
 		</OR>
 	</Filter>
 	<Filter name="GasmaskAndPistolLeft">
@@ -3836,8 +3843,8 @@
 	</Filter>
 	<Filter name="NVG">
 		<OR>
-			<HEAD1POS op="in">-1</HEAD1POS>
-			<HEAD2POS op="in">-1</HEAD2POS>
+			<HEAD1POS op="in">461, 462, 463, 464, 465, 466, 467</HEAD1POS>
+			<HEAD2POS op="in">461, 462, 463, 464, 465, 466, 467</HEAD2POS>
 		</OR>
 	</Filter>
 	<Filter name="NVGAndPistolLeft">
@@ -3931,7 +3938,7 @@
 	</Filter>
 	<Filter name="HasCombatKnifeInHand">
 		<AND>
-			<HANDPOS op="in">5872</HANDPOS>
+			<HANDPOS op="in">5851, 5852, 5853, 5863, 5871, 5872, 5873, 5875</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasMacheteInHand">
@@ -3951,22 +3958,22 @@
 	</Filter>
 	<Filter name="HasRamboKnifeInHand">
 		<AND>
-			<HANDPOS op="in">-1</HANDPOS>
+			<HANDPOS op="in">5878</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasKaBarCutlassInHand">
 		<AND>
-			<HANDPOS op="in">5881</HANDPOS>
+			<HANDPOS op="in">5877, 5881</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasKCBKnifeInHand">
 		<AND>
-			<HANDPOS op="in">5876</HANDPOS>
+			<HANDPOS op="in">5874, 5876</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasExactoKnifeInHand">
 		<AND>
-			<HANDPOS op="in">5864</HANDPOS>
+			<HANDPOS op="in">5861, 5862, 5864</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasUmbrellaInHand">
@@ -3981,7 +3988,7 @@
 	</Filter>
 	<Filter name="HasBatonInHand">
 		<AND>
-			<HANDPOS op="in">5825, 5841, 5842, 5843</HANDPOS>
+			<HANDPOS op="in">5822, 5823, 5825, 5841, 5842, 5843</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasShovelInHand">
@@ -3996,12 +4003,12 @@
 	</Filter>
 	<Filter name="HasKnuckleDusterInHand">
 		<AND>
-			<HANDPOS op="in">-1</HANDPOS>
+			<HANDPOS op="in">5821</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasNightstickInHand">
 		<AND>
-			<HANDPOS op="in">-1</HANDPOS>
+			<HANDPOS op="in">5824</HANDPOS>
 		</AND>
 	</Filter>
 	<Filter name="HasStunGunInHand">
