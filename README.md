@@ -21,7 +21,7 @@ All 7 `Filters.xml` files have been simulated against the JA2 1.13+AI C++ LOBOT 
 | **Data-AIM** | [Filters.xml](Filters/Data-AIM/TableData/LogicalBodyTypes/Filters.xml) | **0** | 911 specific / 8 generic | 313 | 144 |
 | **Data-AV** | [Filters.xml](Filters/Data-AV/TableData/LogicalBodyTypes/Filters.xml) | **0** | 823 specific / 10 generic | 216 | 120 |
 | **Data-BRAINMOD** | [Filters.xml](Filters/Data-BRAINMOD/TableData/LogicalBodyTypes/Filters.xml) | **0** | 1346 specific / 13 generic | 371 | 166 |
-| **Data-IoV_Revised** | [Filters.xml](Filters/Data-IoV_Revised/TableData/LogicalBodyTypes/Filters.xml) | **0** | 1125 specific / 7 generic | 178 | 116 |
+| **Data-IoV_Revised** | [Filters.xml](Filters/Data-IoV_Revised/TableData/LogicalBodyTypes/Filters.xml) | **0** | 1124 specific / 8 generic | 178 | 116 |
 
 ## Installation
 1. Download the desired `Filters.xml` (either directly from the repo or after customizing it in the Interactive Editor).
